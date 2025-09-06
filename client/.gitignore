@@ -1,0 +1,13 @@
+# Logs
+*.log
+
+# Configuration files (if they contain sensitive data)
+config.local.js
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

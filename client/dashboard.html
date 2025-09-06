@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+</head>
+<body>
+    <h2>Dashboard</h2>
+    <button id="logout">Logout</button>
+
+    <div>
+        <h3>Upload Image</h3>
+        <form id="uploadForm">
+            Select image: <input type="file" id="image" required>
+            <input type="submit" value="Upload Image">
+        </form>
+    </div>
+    <div>
+        <h3>Images</h3>
+        <button id="fetchImages">Fetch Images</button>
+        <div id="imagesList"></div>
+    </div>
+    <div>
+        <h3>Update Image</h3>
+        Image ID: <input type="text" id="updateImageId" required>
+        New Image URL: <input type="text" id="newImageUrl" required>
+        <button id="updateImage">Update Image</button>
+    </div>
+    <div>
+        <h3>Delete Image</h3>
+        Image ID: <input type="text" id="deleteImageId" required>
+        <button id="deleteImage">Delete Image</button>
+    </div>
+
+    <script src="dashboard.js"></script>
+    <script src="config.js"></script>
+
+</body>
+</html>
